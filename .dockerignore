@@ -1,0 +1,17 @@
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+
+.git/
+.gitignore
